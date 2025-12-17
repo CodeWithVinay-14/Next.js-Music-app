@@ -1,0 +1,124 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Guitar Fundamentals",
+      "slug": "guitar-fundamentals",
+      "description": "Learn the basics of playing guitar with step-by-step beginner lessons.",
+      "price": 99.99,
+      "instructor": "John Doe",
+      "isFeatured": true,
+      "image": "/courses/guitar.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Piano Essentials",
+      "slug": "piano-essentials",
+      "description": "Master notes, chords, and melodies in this complete piano starter course.",
+      "price": 109.99,
+      "instructor": "Emily Carter",
+      "isFeatured": false,
+      "image": "/courses/piano.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Violin for Beginners",
+      "slug": "violin-for-beginners",
+      "description": "Develop strong fundamentals and learn classical techniques for violin.",
+      "price": 119.99,
+      "instructor": "Michael Hart",
+      "isFeatured": true,
+      "image": "/courses/violin.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Drum Basics",
+      "slug": "drum-basics",
+      "description": "Discover rhythm, timing, and drumming techniques suitable for all ages.",
+      "price": 89.99,
+      "instructor": "Liam Brooks",
+      "isFeatured": false,
+      "image": "/courses/drums.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Ukulele Starter Course",
+      "slug": "ukulele-starter-course",
+      "description": "A fun and easy beginner-friendly ukulele course for all skill levels.",
+      "price": 79.99,
+      "instructor": "Sarah Lewis",
+      "isFeatured": true,
+      "image": "/courses/ukulele.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Flute Foundations",
+      "slug": "flute-foundations",
+      "description": "Learn breath control, tone production, and essential flute techniques.",
+      "price": 95.99,
+      "instructor": "Ava Morgan",
+      "isFeatured": false,
+      "image": "/courses/flute.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Saxophone Essentials",
+      "slug": "saxophone-essentials",
+      "description": "Master the basics of saxophone playing and learn smooth jazz techniques.",
+      "price": 129.99,
+      "instructor": "Noah Green",
+      "isFeatured": true,
+      "image": "/courses/saxophone.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Bass Guitar Beginner Guide",
+      "slug": "bass-guitar-beginner-guide",
+      "description": "Learn grooves, scales, and rhythm techniques for the bass guitar.",
+      "price": 99.99,
+      "instructor": "Chris Walker",
+      "isFeatured": false,
+      "image": "/courses/bass-guitar.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Clarinet Fundamentals",
+      "slug": "clarinet-fundamentals",
+      "description": "Start your clarinet journey with tone, breathing, and note exercises.",
+      "price": 94.99,
+      "instructor": "Olivia Turner",
+      "isFeatured": true,
+      "image": "/courses/clarinet.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Trumpet Mastery",
+      "slug": "trumpet-mastery",
+      "description": "Learn embouchure control, articulation, and core trumpet techniques.",
+      "price": 119.99,
+      "instructor": "Benjamin Clark",
+      "isFeatured": false,
+      "image": "/courses/trumpet.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Harmonica for Everyone",
+      "slug": "harmonica-for-everyone",
+      "description": "Play melodies, blues riffs, and harmonica rhythms with ease.",
+      "price": 69.99,
+      "instructor": "Ella James",
+      "isFeatured": true,
+      "image": "/courses/harmonica.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Tabla for Beginners",
+      "slug": "tabla-for-beginners",
+      "description": "Learn Indian classical rhythms, hand positions, and basic tabla patterns.",
+      "price": 89.99,
+      "instructor": "Arjun Mehta",
+      "isFeatured": false,
+      "image": "/courses/tabla.jpg"
+    }
+  ]
+}
